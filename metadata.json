@@ -1,0 +1,6 @@
+{
+  "name": "Đặc Sản Trà Vinh – Vĩnh Long",
+  "description": "Trang giới thiệu nét đẹp ẩm thực và đặc sản nổi tiếng của Trà Vinh và Vĩnh Long hiện nay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
